@@ -1,0 +1,23 @@
+name: Suggest a video
+description: Point us at a video made with Claude
+labels: [suggestion]
+body:
+  - type: input
+    id: post
+    attributes:
+      label: Link to the creator's post
+      placeholder: https://x.com/handle/status/...
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Which Claude model or tool does the creator say they used?
+      placeholder: Opus 5.5 in Claude Code
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Where did the creator share the prompt? (optional)
+      description: A link to the creator's own post or reply. Leave empty if they didn't share one.

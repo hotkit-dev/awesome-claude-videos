@@ -1,0 +1,26 @@
+name: Removal or change request
+description: You made a video on this list and want it changed or removed
+labels: [removal]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Link to your post
+      placeholder: https://x.com/handle/status/...
+    validations:
+      required: true
+  - type: dropdown
+    id: action
+    attributes:
+      label: What should we do?
+      options:
+        - Remove the entry
+        - Remove only the prompt
+        - Change the credit or a link
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else (optional)
+      description: No reason needed. We act within 72 hours.
