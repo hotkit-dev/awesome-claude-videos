@@ -5,7 +5,7 @@
 - Model: Claude Opus 5.5
 - Prompt source: post by @konstantinsaifo, https://x.com/konstantinsaifo/status/2104094723887501736
 - Note: As written in the post ("I asked Claude Opus 5.5 to ...").
-- Remake to compare: https://hotkit.dev/ai-videos/opus-5-5/exploded-engine-explainer/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-videos
+- Remake to compare: https://hotkit.dev/hot/exploded-engine-explainer?utm_source=github&utm_medium=referral&utm_campaign=awesome-claude-videos
 
 The prompt below is quoted exactly as @konstantinsaifo published it. Copyright stays with the creator; it is not covered by this repository's CC0 dedication.
 

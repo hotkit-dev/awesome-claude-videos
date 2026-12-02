@@ -21,7 +21,7 @@ README = ROOT / 'README.md'
 PROMPTS = ROOT / 'prompts'
 
 SITE = 'https://hotkit.dev'
-UTM = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-videos'
+UTM = 'utm_source=github&utm_medium=referral&utm_campaign=awesome-claude-videos'
 INLINE_PROMPT_MAX = 300
 PROMPT_STATUSES = {'shared', 'not_shared', 'elsewhere'}
 POST_URL = re.compile(r'^https://x\.com/[A-Za-z0-9_]{1,15}/status/\d+$')
@@ -74,10 +74,11 @@ def validate(doc):
             errors.append(f'{vid}: prompt.status must be one of {sorted(PROMPT_STATUSES)}')
         if p.get('status') == 'shared' and not (p.get('text') and p.get('source_url')):
             errors.append(f'{vid}: a shared prompt needs text and source_url')
-        for key, prefix in (('remake_url', f'{SITE}/ai-videos/'), ('skill_url', f'{SITE}/skills/')):
+        for key in ('remake_url', 'skill_url'):
             u = v.get('hotkit', {}).get(key)
-            if u and not (u.startswith(prefix) and u.endswith('/')):
-                errors.append(f'{vid}: hotkit.{key} must look like {prefix}<...>/')
+            prefixes = (f'{SITE}/hot/', f'{SITE}/skills/') if key == 'remake_url' else (f'{SITE}/skills/',)
+            if u and (not u.startswith(prefixes) or u.endswith('/') or '?' in u):
+                errors.append(f'{vid}: hotkit.{key} must use a final /hot/<slug> or /skills/<slug> URL')
     return errors
 
 
@@ -157,7 +158,7 @@ def build(doc):
     shared = [v for v in videos if v['prompt']['status'] == 'shared']
     remakes = [v for v in videos if v.get('hotkit', {}).get('remake_url')]
     read_dates = sorted({v['stats']['read_at'][:10] for v in videos if v['stats'].get('read_at')})
-    gallery = utm(f'{SITE}/ai-videos/')
+    gallery = utm(f'{SITE}/hot')
     badge = lambda label, msg, color: f'https://img.shields.io/badge/{label}-{msg}-{color}'
 
     md = [
@@ -206,7 +207,7 @@ def build(doc):
         'Keep the creator\'s model and effort settings if they mention them.',
         '3. Ask for the result as a single HTML file you can open in a browser, then screen-record it if you want a video. '
         'Blender and Three.js prompts need those tools installed.',
-        f'4. To skip the trial and error, use the skill pack linked from an entry. Each one is on [hotkit.dev]({utm(SITE + "/skills/")}) '
+        f'4. To skip the trial and error, use the skill pack linked from an entry. Each one is on [hotkit.dev]({utm(SITE + "/skills")}) '
         'and installs into your agent.',
         '',
         'Many great videos never had their prompt published. For those we link the post and write "not shared"; we do not guess or rewrite prompts.',
@@ -242,16 +243,20 @@ def build(doc):
 
 
 def check_links(doc):
+    class NoRedirect(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, req, fp, code, msg, headers, newurl):
+            return None
+    opener = urllib.request.build_opener(NoRedirect)
+    urls = sorted(set(re.findall(r'https://hotkit\.dev[^\s)<>]+', build(doc)[README])))
     bad = []
-    for v in doc['videos']:
-        for u in filter(None, v.get('hotkit', {}).values()):
-            try:
-                req = urllib.request.Request(u, method='HEAD', headers={'User-Agent': 'awesome-claude-videos-linkcheck'})
-                code = urllib.request.urlopen(req, timeout=15).status
-            except Exception as e:  # noqa: BLE001 - report every failure the same way
-                code = getattr(e, 'code', type(e).__name__)
-            if code != 200:
-                bad.append(f'{v["id"]}: {u} -> {code}')
+    for u in urls:
+        try:
+            req = urllib.request.Request(u, method='HEAD', headers={'User-Agent': 'awesome-claude-videos-linkcheck'})
+            code = opener.open(req, timeout=15).status
+        except Exception as e:
+            code = getattr(e, 'code', type(e).__name__)
+        if code != 200:
+            bad.append(f'{u} -> {code}')
     return bad
 
 

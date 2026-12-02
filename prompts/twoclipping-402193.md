@@ -4,7 +4,7 @@
 - Original post: https://x.com/twoclipping/status/2103273003555402193
 - Model: Claude Opus 5.5
 - Prompt source: post by @twoclipping, https://x.com/twoclipping/status/2103273003555402193
-- Remake to compare: https://hotkit.dev/ai-videos/opus-5-5/shape-to-ui-states/?utm_source=github&utm_medium=readme&utm_campaign=awesome-claude-videos
+- Remake to compare: https://hotkit.dev/skills/shape-to-ui-states?utm_source=github&utm_medium=referral&utm_campaign=awesome-claude-videos
 
 The prompt below is quoted exactly as @twoclipping published it. Copyright stays with the creator; it is not covered by this repository's CC0 dedication.
 

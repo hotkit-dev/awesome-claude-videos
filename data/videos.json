@@ -52,11 +52,11 @@
       "duration_s": 14,
       "tools": [],
       "stats": {
-        "views": 1186826,
-        "likes": 12811,
-        "bookmarks": 21204,
+        "views": 1199922,
+        "likes": 12880,
+        "bookmarks": 21334,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "shared",
@@ -66,8 +66,8 @@
         "source": "post"
       },
       "hotkit": {
-        "skill_url": "https://hotkit.dev/skills/shape-to-ui-states/",
-        "remake_url": "https://hotkit.dev/ai-videos/opus-5-5/shape-to-ui-states/"
+        "skill_url": "https://hotkit.dev/skills/shape-to-ui-states",
+        "remake_url": "https://hotkit.dev/skills/shape-to-ui-states"
       },
       "verified_at": "2026-11-10"
     },
@@ -85,11 +85,11 @@
       "duration_s": 15,
       "tools": [],
       "stats": {
-        "views": 2319787,
-        "likes": 17242,
-        "bookmarks": 13156,
+        "views": 2331293,
+        "likes": 17238,
+        "bookmarks": 13138,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "shared",
@@ -100,8 +100,8 @@
         "note": "Run on Max effort."
       },
       "hotkit": {
-        "skill_url": "https://hotkit.dev/skills/resume-motion-showreel/",
-        "remake_url": "https://hotkit.dev/ai-videos/opus-5-5/resume-motion-showreel/"
+        "skill_url": "https://hotkit.dev/skills/resume-motion-showreel",
+        "remake_url": "https://hotkit.dev/skills/resume-motion-showreel"
       },
       "verified_at": "2026-11-10"
     },
@@ -119,11 +119,11 @@
       "duration_s": 15,
       "tools": [],
       "stats": {
-        "views": 150085,
-        "likes": 343,
-        "bookmarks": 443,
+        "views": 151709,
+        "likes": 344,
+        "bookmarks": 442,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared",
@@ -146,16 +146,19 @@
       "duration_s": 32,
       "tools": [],
       "stats": {
-        "views": 1849240,
-        "likes": 9844,
-        "bookmarks": 4271,
+        "views": 1856227,
+        "likes": 9859,
+        "bookmarks": 4266,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared"
       },
-      "hotkit": {},
+      "hotkit": {
+        "remake_url": "https://hotkit.dev/hot/sketch-cosmos-montage",
+        "skill_url": "https://hotkit.dev/skills/sketch-cosmos-montage"
+      },
       "verified_at": "2026-11-10"
     },
     {
@@ -172,11 +175,11 @@
       "duration_s": 64,
       "tools": [],
       "stats": {
-        "views": 23153,
-        "likes": 96,
-        "bookmarks": 71,
+        "views": 23204,
+        "likes": 94,
+        "bookmarks": 70,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "shared",
@@ -204,11 +207,11 @@
         "Three.js"
       ],
       "stats": {
-        "views": 98510,
-        "likes": 1555,
-        "bookmarks": 1625,
+        "views": 106961,
+        "likes": 1575,
+        "bookmarks": 1648,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -233,11 +236,11 @@
         "JavaScript"
       ],
       "stats": {
-        "views": 4058376,
-        "likes": 11317,
-        "bookmarks": 12094,
+        "views": 4079230,
+        "likes": 11349,
+        "bookmarks": 12112,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "shared",
@@ -266,19 +269,19 @@
         "Midjourney"
       ],
       "stats": {
-        "views": 20213151,
-        "likes": 16500,
-        "bookmarks": 13935,
+        "views": 20262510,
+        "likes": 16518,
+        "bookmarks": 13926,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared",
         "note": "The author reused @donaldjewkes's published prompt with Midjourney images and a moodboard; see that entry."
       },
       "hotkit": {
-        "skill_url": "https://hotkit.dev/skills/halftone-portrait-pop/",
-        "remake_url": "https://hotkit.dev/ai-videos/opus-5-5/halftone-portrait-pop/"
+        "skill_url": "https://hotkit.dev/skills/halftone-portrait-pop",
+        "remake_url": "https://hotkit.dev/hot/halftone-portrait-pop"
       },
       "verified_at": "2026-11-10"
     },
@@ -296,11 +299,11 @@
       "duration_s": 157,
       "tools": [],
       "stats": {
-        "views": 777768,
-        "likes": 5118,
-        "bookmarks": 4038,
+        "views": 780847,
+        "likes": 5103,
+        "bookmarks": 4033,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared",
@@ -323,11 +326,11 @@
       "duration_s": 15,
       "tools": [],
       "stats": {
-        "views": 859507,
-        "likes": 6294,
-        "bookmarks": 2520,
+        "views": 860586,
+        "likes": 6280,
+        "bookmarks": 2514,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -349,11 +352,11 @@
       "duration_s": 30,
       "tools": [],
       "stats": {
-        "views": 7638288,
-        "likes": 3067,
-        "bookmarks": 1164,
+        "views": 7640015,
+        "likes": 3054,
+        "bookmarks": 1156,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -375,11 +378,11 @@
       "duration_s": 91,
       "tools": [],
       "stats": {
-        "views": 103353,
-        "likes": 1580,
-        "bookmarks": 637,
+        "views": 103944,
+        "likes": 1583,
+        "bookmarks": 633,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:35+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -403,11 +406,11 @@
         "Three.js"
       ],
       "stats": {
-        "views": 1184566,
-        "likes": 8377,
-        "bookmarks": 5144,
+        "views": 1188875,
+        "likes": 8378,
+        "bookmarks": 5135,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -418,8 +421,8 @@
         "note": "As written in the post (\"I asked Claude Opus 5.5 to ...\")."
       },
       "hotkit": {
-        "skill_url": "https://hotkit.dev/skills/exploded-engine-explainer/",
-        "remake_url": "https://hotkit.dev/ai-videos/opus-5-5/exploded-engine-explainer/"
+        "skill_url": "https://hotkit.dev/skills/exploded-engine-explainer",
+        "remake_url": "https://hotkit.dev/hot/exploded-engine-explainer"
       },
       "verified_at": "2026-11-10"
     },
@@ -437,11 +440,11 @@
       "duration_s": 32,
       "tools": [],
       "stats": {
-        "views": 3572386,
-        "likes": 16351,
-        "bookmarks": 10070,
+        "views": 3590807,
+        "likes": 16364,
+        "bookmarks": 10051,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -470,11 +473,11 @@
         "Runway"
       ],
       "stats": {
-        "views": 915952,
-        "likes": 4259,
-        "bookmarks": 3696,
+        "views": 917517,
+        "likes": 4253,
+        "bookmarks": 3688,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -501,11 +504,11 @@
       "duration_s": 39,
       "tools": [],
       "stats": {
-        "views": 2538438,
-        "likes": 8375,
-        "bookmarks": 3539,
+        "views": 2540964,
+        "likes": 8321,
+        "bookmarks": 3448,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -527,16 +530,19 @@
       "duration_s": 15,
       "tools": [],
       "stats": {
-        "views": 242709,
-        "likes": 1635,
-        "bookmarks": 858,
+        "views": 247110,
+        "likes": 1630,
+        "bookmarks": 857,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
       },
-      "hotkit": {},
+      "hotkit": {
+        "remake_url": "https://hotkit.dev/hot/art-history-speedrun",
+        "skill_url": "https://hotkit.dev/skills/art-history-speedrun"
+      },
       "verified_at": "2026-11-10"
     },
     {
@@ -553,16 +559,19 @@
       "duration_s": 42,
       "tools": [],
       "stats": {
-        "views": 211349,
-        "likes": 2084,
-        "bookmarks": 2875,
+        "views": 217166,
+        "likes": 2111,
+        "bookmarks": 2909,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
       },
-      "hotkit": {},
+      "hotkit": {
+        "remake_url": "https://hotkit.dev/hot/ux-decision-redline",
+        "skill_url": "https://hotkit.dev/skills/ux-decision-redline"
+      },
       "verified_at": "2026-11-10"
     },
     {
@@ -579,11 +588,11 @@
       "duration_s": 172,
       "tools": [],
       "stats": {
-        "views": 10658,
+        "views": 10764,
         "likes": 196,
-        "bookmarks": 130,
+        "bookmarks": 129,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -616,11 +625,11 @@
         "Three.js"
       ],
       "stats": {
-        "views": 6365637,
-        "likes": 15515,
-        "bookmarks": 19765,
+        "views": 6486253,
+        "likes": 15783,
+        "bookmarks": 19831,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "elsewhere",
@@ -646,11 +655,11 @@
         "Blender"
       ],
       "stats": {
-        "views": 3901053,
-        "likes": 17177,
-        "bookmarks": 10101,
+        "views": 3935700,
+        "likes": 17223,
+        "bookmarks": 10086,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -672,11 +681,11 @@
       "duration_s": 171,
       "tools": [],
       "stats": {
-        "views": 3669828,
-        "likes": 4940,
-        "bookmarks": 4630,
+        "views": 3680930,
+        "likes": 4973,
+        "bookmarks": 4621,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared",
@@ -702,11 +711,11 @@
         "Blender"
       ],
       "stats": {
-        "views": 1570397,
-        "likes": 5092,
-        "bookmarks": 2308,
+        "views": 1571199,
+        "likes": 5071,
+        "bookmarks": 2293,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -728,11 +737,11 @@
       "duration_s": 59,
       "tools": [],
       "stats": {
-        "views": 18585,
-        "likes": 182,
-        "bookmarks": 36,
+        "views": 18868,
+        "likes": 181,
+        "bookmarks": 37,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared",
@@ -757,11 +766,11 @@
         "Blender"
       ],
       "stats": {
-        "views": 167478,
-        "likes": 1165,
-        "bookmarks": 430,
+        "views": 169031,
+        "likes": 1166,
+        "bookmarks": 431,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -789,11 +798,11 @@
         "Three.js"
       ],
       "stats": {
-        "views": 488544,
-        "likes": 6564,
-        "bookmarks": 3809,
+        "views": 490491,
+        "likes": 6552,
+        "bookmarks": 3803,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -821,11 +830,11 @@
         "Bend2"
       ],
       "stats": {
-        "views": 346437,
-        "likes": 389,
+        "views": 346644,
+        "likes": 387,
         "bookmarks": 224,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -854,11 +863,11 @@
         "Claude Code"
       ],
       "stats": {
-        "views": 103560,
-        "likes": 2149,
-        "bookmarks": 815,
+        "views": 109969,
+        "likes": 2193,
+        "bookmarks": 840,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
@@ -883,11 +892,11 @@
         "Blender"
       ],
       "stats": {
-        "views": 22153,
+        "views": 24018,
         "likes": 264,
-        "bookmarks": 451,
+        "bookmarks": 449,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "elsewhere",
@@ -910,17 +919,17 @@
       "duration_s": 659,
       "tools": [],
       "stats": {
-        "views": 22982,
-        "likes": 344,
-        "bookmarks": 464,
+        "views": 23301,
+        "likes": 345,
+        "bookmarks": 468,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:54+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
       },
       "hotkit": {
-        "skill_url": "https://hotkit.dev/skills/scroll-companion-3d-landing/",
+        "skill_url": "https://hotkit.dev/skills/scroll-companion-3d-landing",
         "remake_url": null
       },
       "verified_at": "2026-11-10"
@@ -939,11 +948,11 @@
       "duration_s": 26,
       "tools": [],
       "stats": {
-        "views": 353624,
-        "likes": 3259,
-        "bookmarks": 4681,
+        "views": 355279,
+        "likes": 3261,
+        "bookmarks": 4673,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "shared",
@@ -952,7 +961,10 @@
         "source_url": "https://x.com/deedydas/status/2102787937482252537",
         "source": "post"
       },
-      "hotkit": {},
+      "hotkit": {
+        "remake_url": "https://hotkit.dev/hot/token-stream-launch-film",
+        "skill_url": "https://hotkit.dev/skills/token-stream-launch-film"
+      },
       "verified_at": "2026-11-10"
     },
     {
@@ -969,17 +981,20 @@
       "duration_s": 30,
       "tools": [],
       "stats": {
-        "views": 9692,
+        "views": 9734,
         "likes": 122,
         "bookmarks": 40,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared",
         "note": "The author says it was one prompt but does not share it."
       },
-      "hotkit": {},
+      "hotkit": {
+        "remake_url": "https://hotkit.dev/hot/chalk-blueprint-intro",
+        "skill_url": "https://hotkit.dev/skills/chalk-blueprint-intro"
+      },
       "verified_at": "2026-11-10"
     },
     {
@@ -996,16 +1011,19 @@
       "duration_s": 37,
       "tools": [],
       "stats": {
-        "views": 25067,
-        "likes": 243,
-        "bookmarks": 167,
+        "views": 25163,
+        "likes": 244,
+        "bookmarks": 166,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
       },
-      "hotkit": {},
+      "hotkit": {
+        "remake_url": "https://hotkit.dev/hot/pixel-pet-companion-launch",
+        "skill_url": "https://hotkit.dev/skills/pixel-pet-companion-launch"
+      },
       "verified_at": "2026-11-10"
     },
     {
@@ -1022,17 +1040,17 @@
       "duration_s": 23,
       "tools": [],
       "stats": {
-        "views": 487962,
-        "likes": 4747,
-        "bookmarks": 3086,
+        "views": 499571,
+        "likes": 4754,
+        "bookmarks": 3078,
         "source": "X public counts (read via api.fxtwitter.com)",
-        "read_at": "2026-11-10T12:53+0800"
+        "read_at": "2026-12-02T17:36+0800"
       },
       "prompt": {
         "status": "not_shared"
       },
       "hotkit": {
-        "skill_url": "https://hotkit.dev/skills/device-frame-collage-deck/",
+        "skill_url": "https://hotkit.dev/skills/device-frame-collage-deck",
         "remake_url": null
       },
       "verified_at": "2026-11-10"
